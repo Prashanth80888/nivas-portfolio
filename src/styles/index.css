@@ -1,0 +1,162 @@
+@import '@fontsource-variable/bricolage-grotesque/wdth.css';
+@import '@fontsource-variable/inter/wght.css';
+@import '@fontsource/instrument-serif/400.css';
+@import '@fontsource/instrument-serif/400-italic.css';
+@import '@fontsource/noto-sans-kannada/kannada-500.css';
+@import '@fontsource/noto-sans-kannada/kannada-700.css';
+@import 'tailwindcss';
+
+/* ───────────────────────── Screen & Paper — design tokens ───────────────────────── */
+@theme {
+  --color-paper: #f2ede3;
+  --color-paper-2: #e8e0d1;
+  --color-paper-3: #ddd3c1;
+  --color-ink: #15130f;
+  --color-ink-2: #2a2620;
+  --color-mute: #6b6458;
+  --color-line: rgb(21 19 15 / 0.14);
+  --color-vermilion: #e8432d;
+  --color-cyan: #12a3c9;
+  --color-magenta: #d6337f;
+  --color-yellow: #f3c61f;
+
+  /* project palettes — sampled from the artwork */
+  --color-foodgo: #ef2a39;
+  --color-foodgo-blush: #fc7173;
+  --color-cocoa: #3c2f2f;
+  --color-cocoa-deep: #1b1414;
+  --color-mist: #fff5f5;
+  --color-navy: #1d2a6e;
+  --color-navy-deep: #111a4a;
+  --color-sky: #dce8f7;
+  --color-lavender: #ece6f5;
+  --color-plum: #2b2138;
+  --color-plum-accent: #77445e;
+  --color-butter: #fff3df;
+  --color-sunshine-ink: #243447;
+  --color-slate-deep: #202b36;
+  --color-slate-mist: #f6f4f0;
+  --color-slate-accent: #c8a37b;
+
+  --font-display: 'Bricolage Grotesque Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-serif: 'Instrument Serif', ui-serif, Georgia, serif;
+  --font-sans: 'Inter Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-kannada: 'Noto Sans Kannada', 'Nirmala UI', 'Tunga', sans-serif;
+
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-quart: cubic-bezier(0.76, 0, 0.24, 1);
+
+  --breakpoint-xs: 26rem;
+}
+
+/* ───────────────────────── Base ───────────────────────── */
+@layer base {
+  html {
+    background: var(--color-paper);
+    color: var(--color-ink);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+  html.lenis,
+  html.lenis body {
+    height: auto;
+  }
+  .lenis.lenis-smooth {
+    scroll-behavior: auto !important;
+  }
+  .lenis.lenis-stopped {
+    overflow: hidden;
+  }
+  body {
+    font-family: var(--font-sans);
+    overflow-x: clip;
+    min-height: 100svh;
+  }
+  ::selection {
+    background: var(--color-vermilion);
+    color: var(--color-paper);
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-vermilion);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+  img {
+    user-select: none;
+    -webkit-user-drag: none;
+  }
+  @media (pointer: fine) {
+    .has-custom-cursor,
+    .has-custom-cursor a,
+    .has-custom-cursor button {
+      cursor: none;
+    }
+  }
+}
+
+/* ───────────────────────── Utilities ───────────────────────── */
+@utility font-display-wide {
+  font-family: var(--font-display);
+  font-variation-settings: 'wdth' 100;
+  font-stretch: 100%;
+}
+@utility font-display-condensed {
+  font-family: var(--font-display);
+  font-stretch: 75%;
+}
+@utility text-outline {
+  /* Fill is cleared separately so the stroke can still use currentColor. */
+  -webkit-text-fill-color: transparent;
+  -webkit-text-stroke: 1.5px currentColor;
+}
+@utility mono-label {
+  font-family: var(--font-sans);
+  font-size: 0.6875rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-weight: 500;
+  font-feature-settings: 'tnum' 1, 'ss01' 1;
+}
+@utility paper-grain {
+  position: relative;
+  isolation: isolate;
+  &::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 1;
+    opacity: 0.35;
+    mix-blend-mode: multiply;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.08 0 0 0 0 0.07 0 0 0 0 0.06 0 0 0 0.09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+}
+@utility hairline-grid {
+  background-image: linear-gradient(to right, var(--color-line) 1px, transparent 1px);
+  background-size: calc(100% / 12) 100%;
+}
+
+/* Marquee — pure CSS, paused when off-screen via the .is-paused class */
+@keyframes marquee {
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+.marquee-track {
+  animation: marquee var(--marquee-duration, 40s) linear infinite;
+}
+.marquee-track.is-paused {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track {
+    animation: none;
+  }
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+  }
+}

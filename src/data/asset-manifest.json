@@ -1,0 +1,318 @@
+{
+  "brochure/frame-20": {
+    "width": 7440,
+    "height": 10524,
+    "src": "/assets/projects/brochure/frame-20-2400.webp",
+    "srcSet": "/assets/projects/brochure/frame-20-480.webp 480w, /assets/projects/brochure/frame-20-960.webp 960w, /assets/projects/brochure/frame-20-1600.webp 1600w, /assets/projects/brochure/frame-20-2400.webp 2400w",
+    "color": "#FFFFFF",
+    "palette": [
+      "#FFFFFF",
+      "#443F38",
+      "#968886",
+      "#C9C5CC",
+      "#E9E7EC"
+    ]
+  },
+  "brochure/frame-21": {
+    "width": 2480,
+    "height": 3508,
+    "src": "/assets/projects/brochure/frame-21-2400.webp",
+    "srcSet": "/assets/projects/brochure/frame-21-480.webp 480w, /assets/projects/brochure/frame-21-960.webp 960w, /assets/projects/brochure/frame-21-1600.webp 1600w, /assets/projects/brochure/frame-21-2400.webp 2400w",
+    "color": "#FFFFFF",
+    "palette": [
+      "#FFFFFF",
+      "#D6D5D5",
+      "#EDEBEB",
+      "#AEAEAF"
+    ]
+  },
+  "brochure/frame-22": {
+    "width": 7440,
+    "height": 10524,
+    "src": "/assets/projects/brochure/frame-22-2400.webp",
+    "srcSet": "/assets/projects/brochure/frame-22-480.webp 480w, /assets/projects/brochure/frame-22-960.webp 960w, /assets/projects/brochure/frame-22-1600.webp 1600w, /assets/projects/brochure/frame-22-2400.webp 2400w",
+    "color": "#FFFEFE",
+    "palette": [
+      "#FFFEFE",
+      "#A9A3A1",
+      "#CDC9C7",
+      "#81716D",
+      "#29281E",
+      "#ECE9E9"
+    ]
+  },
+  "brochure/frame-29": {
+    "width": 7440,
+    "height": 10524,
+    "src": "/assets/projects/brochure/frame-29-2400.webp",
+    "srcSet": "/assets/projects/brochure/frame-29-480.webp 480w, /assets/projects/brochure/frame-29-960.webp 960w, /assets/projects/brochure/frame-29-1600.webp 1600w, /assets/projects/brochure/frame-29-2400.webp 2400w",
+    "color": "#FFFFFF",
+    "palette": [
+      "#FFFFFF",
+      "#D5D9DD",
+      "#C0BCC1"
+    ]
+  },
+  "brochure/frame-30": {
+    "width": 7440,
+    "height": 10524,
+    "src": "/assets/projects/brochure/frame-30-2400.webp",
+    "srcSet": "/assets/projects/brochure/frame-30-480.webp 480w, /assets/projects/brochure/frame-30-960.webp 960w, /assets/projects/brochure/frame-30-1600.webp 1600w, /assets/projects/brochure/frame-30-2400.webp 2400w",
+    "color": "#FFFFFF",
+    "palette": [
+      "#FFFFFF",
+      "#E7E3E5",
+      "#C6C0C1",
+      "#8D726A"
+    ]
+  },
+  "brochure/frame-32": {
+    "width": 7440,
+    "height": 10524,
+    "src": "/assets/projects/brochure/frame-32-2400.webp",
+    "srcSet": "/assets/projects/brochure/frame-32-480.webp 480w, /assets/projects/brochure/frame-32-960.webp 960w, /assets/projects/brochure/frame-32-1600.webp 1600w, /assets/projects/brochure/frame-32-2400.webp 2400w",
+    "color": "#FFFFFF",
+    "palette": [
+      "#FFFFFF",
+      "#D6DAE0",
+      "#C1B2BF",
+      "#44A1BA"
+    ]
+  },
+  "brochure/frame-398": {
+    "width": 2480,
+    "height": 3508,
+    "src": "/assets/projects/brochure/frame-398-2400.webp",
+    "srcSet": "/assets/projects/brochure/frame-398-480.webp 480w, /assets/projects/brochure/frame-398-960.webp 960w, /assets/projects/brochure/frame-398-1600.webp 1600w, /assets/projects/brochure/frame-398-2400.webp 2400w",
+    "color": "#FFFFFF",
+    "palette": [
+      "#FFFFFF",
+      "#E4E3E9",
+      "#C7B8C9",
+      "#3A9FBC"
+    ]
+  },
+  "calendar/frame-8": {
+    "width": 3508,
+    "height": 4961,
+    "src": "/assets/projects/calendar/frame-8-2400.webp",
+    "srcSet": "/assets/projects/calendar/frame-8-480.webp 480w, /assets/projects/calendar/frame-8-960.webp 960w, /assets/projects/calendar/frame-8-1600.webp 1600w, /assets/projects/calendar/frame-8-2400.webp 2400w",
+    "color": "#FEFFFF",
+    "palette": [
+      "#FEFFFF",
+      "#77445E",
+      "#A99BAE",
+      "#D6CED5",
+      "#ECEBED"
+    ]
+  },
+  "food-app/01-splash": {
+    "width": 430,
+    "height": 932,
+    "src": "/assets/projects/food-app/01-splash-430.webp",
+    "srcSet": "/assets/projects/food-app/01-splash-430.webp 430w",
+    "color": "#EF2D3C",
+    "palette": [
+      "#EF2D3C",
+      "#F9696C",
+      "#F44B54",
+      "#A46E3B",
+      "#5F361A",
+      "#E8AF94"
+    ]
+  },
+  "food-app/02-home": {
+    "width": 430,
+    "height": 932,
+    "src": "/assets/projects/food-app/02-home-430.webp",
+    "srcSet": "/assets/projects/food-app/02-home-430.webp 430w",
+    "color": "#F4F2F2",
+    "palette": [
+      "#F4F2F2",
+      "#C8433C",
+      "#DCD6D2",
+      "#BFACA3"
+    ]
+  },
+  "food-app/03-home-alt-nav": {
+    "width": 430,
+    "height": 932,
+    "src": "/assets/projects/food-app/03-home-alt-nav-430.webp",
+    "srcSet": "/assets/projects/food-app/03-home-alt-nav-430.webp 430w",
+    "color": "#F4F2F2",
+    "palette": [
+      "#F4F2F2",
+      "#CA433D",
+      "#C0ADA5",
+      "#DDD7D4"
+    ]
+  },
+  "food-app/04-detail-cheeseburger": {
+    "width": 430,
+    "height": 932,
+    "src": "/assets/projects/food-app/04-detail-cheeseburger-430.webp",
+    "srcSet": "/assets/projects/food-app/04-detail-cheeseburger-430.webp 430w",
+    "color": "#FFFFFF",
+    "palette": [
+      "#FFFFFF",
+      "#6C3E2D",
+      "#DFD8D3",
+      "#EEEDEC",
+      "#CA9073"
+    ]
+  },
+  "food-app/05-detail-veggie-burger": {
+    "width": 430,
+    "height": 932,
+    "src": "/assets/projects/food-app/05-detail-veggie-burger-430.webp",
+    "srcSet": "/assets/projects/food-app/05-detail-veggie-burger-430.webp 430w",
+    "color": "#FFFFFF",
+    "palette": [
+      "#FFFFFF",
+      "#7B4E2E",
+      "#DCD6D2",
+      "#C79864",
+      "#EDEDEC"
+    ]
+  },
+  "food-app/06-detail-chicken-burger": {
+    "width": 430,
+    "height": 932,
+    "src": "/assets/projects/food-app/06-detail-chicken-burger-430.webp",
+    "srcSet": "/assets/projects/food-app/06-detail-chicken-burger-430.webp 430w",
+    "color": "#FFFFFF",
+    "palette": [
+      "#FFFFFF",
+      "#87492A",
+      "#DDD7D2",
+      "#EDECEB",
+      "#C89270"
+    ]
+  },
+  "food-app/07-detail-mushroom-burger": {
+    "width": 430,
+    "height": 932,
+    "src": "/assets/projects/food-app/07-detail-mushroom-burger-430.webp",
+    "srcSet": "/assets/projects/food-app/07-detail-mushroom-burger-430.webp 430w",
+    "color": "#FFFFFF",
+    "palette": [
+      "#FFFFFF",
+      "#734F2A",
+      "#DCD7D3",
+      "#ECECEB",
+      "#C68C67"
+    ]
+  },
+  "food-app/08-customize": {
+    "width": 430,
+    "height": 932,
+    "src": "/assets/projects/food-app/08-customize-430.webp",
+    "srcSet": "/assets/projects/food-app/08-customize-430.webp 430w",
+    "color": "#FFFFFF",
+    "palette": [
+      "#FFFFFF",
+      "#6B4B3B",
+      "#C19069",
+      "#D8CDC5",
+      "#EFEAE8"
+    ]
+  },
+  "food-app/09-order-summary-payment": {
+    "width": 430,
+    "height": 932,
+    "src": "/assets/projects/food-app/09-order-summary-payment-430.webp",
+    "srcSet": "/assets/projects/food-app/09-order-summary-payment-430.webp 430w",
+    "color": "#FFFFFF",
+    "palette": [
+      "#FFFFFF",
+      "#DAD9D9",
+      "#493736",
+      "#B0ACAB"
+    ]
+  },
+  "food-app/10-payment-success": {
+    "width": 430,
+    "height": 932,
+    "src": "/assets/projects/food-app/10-payment-success-430.webp",
+    "srcSet": "/assets/projects/food-app/10-payment-success-430.webp 430w",
+    "color": "#F4F4F4",
+    "palette": [
+      "#F4F4F4",
+      "#EA3D4A",
+      "#ECADB2"
+    ]
+  },
+  "food-app/11-user-profile": {
+    "width": 430,
+    "height": 932,
+    "src": "/assets/projects/food-app/11-user-profile-430.webp",
+    "srcSet": "/assets/projects/food-app/11-user-profile-430.webp 430w",
+    "color": "#FFFFFF",
+    "palette": [
+      "#FFFFFF",
+      "#A73836",
+      "#E1CFD1",
+      "#B39897"
+    ]
+  },
+  "kindergarten-process-card/frame-23": {
+    "width": 3189,
+    "height": 4724,
+    "src": "/assets/projects/kindergarten-process-card/frame-23-2400.webp",
+    "srcSet": "/assets/projects/kindergarten-process-card/frame-23-480.webp 480w, /assets/projects/kindergarten-process-card/frame-23-960.webp 960w, /assets/projects/kindergarten-process-card/frame-23-1600.webp 1600w, /assets/projects/kindergarten-process-card/frame-23-2400.webp 2400w",
+    "color": "#F9F7F9",
+    "palette": [
+      "#F9F7F9",
+      "#D4C2C5",
+      "#F18950",
+      "#99DCF9",
+      "#37933C",
+      "#4186C2"
+    ]
+  },
+  "kindergarten-process-card/frame-24": {
+    "width": 3189,
+    "height": 4724,
+    "src": "/assets/projects/kindergarten-process-card/frame-24-2400.webp",
+    "srcSet": "/assets/projects/kindergarten-process-card/frame-24-480.webp 480w, /assets/projects/kindergarten-process-card/frame-24-960.webp 960w, /assets/projects/kindergarten-process-card/frame-24-1600.webp 1600w, /assets/projects/kindergarten-process-card/frame-24-2400.webp 2400w",
+    "color": "#F6F7F6",
+    "palette": [
+      "#F6F7F6",
+      "#F5ECD5",
+      "#C4BFBB",
+      "#C1E4F8",
+      "#F4A87A",
+      "#599951"
+    ]
+  },
+  "recliner/frame-125": {
+    "width": 2000,
+    "height": 2000,
+    "src": "/assets/projects/recliner/frame-125-2000.webp",
+    "srcSet": "/assets/projects/recliner/frame-125-480.webp 480w, /assets/projects/recliner/frame-125-960.webp 960w, /assets/projects/recliner/frame-125-1600.webp 1600w, /assets/projects/recliner/frame-125-2000.webp 2000w",
+    "color": "#2A3744",
+    "palette": [
+      "#2A3744",
+      "#68625F",
+      "#9B9185",
+      "#F9F9F9",
+      "#C9C1B7",
+      "#E6E5E0"
+    ]
+  },
+  "recliner/frame-151": {
+    "width": 2000,
+    "height": 2000,
+    "src": "/assets/projects/recliner/frame-151-2000.webp",
+    "srcSet": "/assets/projects/recliner/frame-151-480.webp 480w, /assets/projects/recliner/frame-151-960.webp 960w, /assets/projects/recliner/frame-151-1600.webp 1600w, /assets/projects/recliner/frame-151-2000.webp 2000w",
+    "color": "#5C5653",
+    "palette": [
+      "#5C5653",
+      "#1E2A37",
+      "#92857B",
+      "#FBFAFA",
+      "#C8B5A2",
+      "#E6E0DA"
+    ]
+  }
+}
