@@ -61,13 +61,13 @@ export function BrochureFeature({ project }: { project: Project }) {
               <div className="relative mx-auto w-full max-w-[420px] shadow-[0_45px_90px_-45px_rgba(21,19,15,0.6)] transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:-translate-y-2">
                 <CropMarks className="text-ink/35" />
                 {current && (
-                  <Artwork key={current.id} art={current} alt={`Brochure — ${captionFor(current.id)}`} fit="contain" reveal={false} sizes="(min-width:1024px) 420px, 90vw" className="bg-white" />
+                  <Artwork key={current.id} art={current} alt={`Brochure — ${captionFor(current.id)}`} fit="contain" reveal={false} sizes="100%" className="bg-white" />
                 )}
               </div>
             </Link>
             {current && <p className="mono-label mt-4 text-center opacity-60">{captionFor(current.id)} · Page {String(active + 1).padStart(2, '0')} of {String(pages.length).padStart(2, '0')}</p>}
 
-            <div className="-mx-5 mt-8 flex gap-3 overflow-x-auto px-5 pb-2 md:mx-0 md:px-0" role="group" aria-label="Brochure pages">
+            <div className="flex flex-col sm:flex-row gap-3 overflow-x-auto px-5 pb-2 md:mx-0 md:px-0" role="group" aria-label="Brochure pages">
               {pages.map((p, i) => (
                 <button
                   key={p.id}
